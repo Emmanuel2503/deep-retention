@@ -4,6 +4,12 @@ Sistema de retención selectiva de clientes bancarios. Una red neuronal (MLP) es
 
 📄 **[Informe ejecutivo (PDF)](reports/figures/informe_ejecutivo.pdf)** · 📐 **[Especificación (SRS)](docs/SRS.md)** · 📖 **[Glosario](docs/GLOSSARY.md)**
 
+# Integrantes
+- Emmanuel Santiago
+- Gabriel Crespo
+- Daniel Haro
+- Ainhoa Hurtado
+
 ## Problema
 
 Retener a todos los clientes por igual reduce el margen del banco. El sistema solo autoriza una acción de retención si la ganancia neta esperada es positiva:
